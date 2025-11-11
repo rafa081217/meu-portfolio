@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Meu Portfólio – Rafael Ribeiro</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topo">
+    <nav class="container">
+      <a class="logo" href="#sobre">Rafael Ribeiro</a>
+      <ul class="menu">
+        <li><a href="#sobre">Sobre Mim</a></li>
+        <li><a href="#formacao">Formação</a></li>
+        <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="sobre" class="secao">
+        <img src="./imagens/perfil.jpg" alt="Foto de Rafael Ribeiro" class="foto-perfil">
+      <h1>Olá! Sou Rafael Ribeiro</h1>
+      <p>Carteiro motorizado nos Correios (SP) e estudante de Tecnologia em Banco de Dados (Uninter). Tenho interesse em dados, BI e projetos sociais.</p>
+    </section>
+
+    <section id="formacao" class="secao">
+      <h2>Formação</h2>
+      <ul>
+        <li>Tecnologia em Banco de Dados – Uninter (em andamento)</li>
+        <li>Estudos complementares: Power BI, SQL, Python, Governança em TI</li>
+      </ul>
+    </section>
+
+    <section id="portfolio" class="secao">
+      <h2>Portfólio</h2>
+      <p>Exemplos de atividades / projetos:</p>
+      <ul>
+        <li>Dashboard de entregas (Power BI)</li>
+        <li>Locker comunitário (ODS 10)</li>
+        <li>Modelagem de dados para BI</li>
+      </ul>
+    </section>
+
+    <section id="contato" class="secao">
+      <h2>Contato</h2>
+      <form id="form">
+        <input type="text" placeholder="Seu nome" required>
+        <input type="email" placeholder="Seu e-mail" required>
+        <textarea placeholder="Mensagem" required></textarea>
+        <button>Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>© <span id="ano"></span> Rafael Ribeiro</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
