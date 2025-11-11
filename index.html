@@ -3,10 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Meu Portfólio – Rafael Ribeiro</title>
+  <title>Meu Portfólio • Rafael Ribeiro</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <!-- Topo fixo com navegação -->
   <header class="topo">
     <nav class="container">
       <a class="logo" href="#sobre">Rafael Ribeiro</a>
@@ -20,43 +21,83 @@
   </header>
 
   <main class="container">
+    <!-- SOBRE -->
     <section id="sobre" class="secao">
-        <img src="./imagens/perfil.jpg" alt="Foto de Rafael Ribeiro" class="foto-perfil">
-      <h1>Olá! Sou Rafael Ribeiro</h1>
-      <p>Carteiro motorizado nos Correios (SP) e estudante de Tecnologia em Banco de Dados (Uninter). Tenho interesse em dados, BI e projetos sociais.</p>
+      <img src="imagens/perfil.jpg" class="foto-perfil" alt="Foto de Rafael Ribeiro" />
+      <h1>Olá! Sou Rafael Ribeiro Pinto</h1>
+      <p>
+        Carteiro motorizado nos Correios (SP) e estudante de Tecnologia em Banco de Dados (Uninter).
+        Tenho interesse em dados, BI e projetos sociais.
+      </p>
     </section>
 
+    <!-- FORMAÇÃO -->
     <section id="formacao" class="secao">
       <h2>Formação</h2>
-      <ul>
-        <li>Tecnologia em Banco de Dados – Uninter (em andamento)</li>
+      <ul class="lista">
+        <li><strong>Tecnologia em Banco de Dados</strong> — Uninter (em andamento)</li>
         <li>Estudos complementares: Power BI, SQL, Python, Governança em TI</li>
       </ul>
     </section>
 
+    <!-- PORTFÓLIO -->
     <section id="portfolio" class="secao">
       <h2>Portfólio</h2>
-      <p>Exemplos de atividades / projetos:</p>
-      <ul>
-        <li>Dashboard de entregas (Power BI)</li>
-        <li>Locker comunitário (ODS 10)</li>
-        <li>Modelagem de dados para BI</li>
-      </ul>
+
+      <div class="cards">
+        <article class="card">
+          <img src="imagens/projeto1.jpg" alt="Projeto de exemplo" />
+          <h3>Dashboard de Entregas (Power BI)</h3>
+          <p>Exemplo de atividade: análise de entregas, tempo e SLAs.</p>
+          <div class="acoes-card">
+            <a class="btn btn_secundaria" href="#" target="_blank" rel="noopener">Ver demo</a>
+          </div>
+        </article>
+
+        <!-- Você pode duplicar este bloco <article> para novos itens -->
+        <!--
+        <article class="card">
+          <img src="imagens/projeto2.jpg" alt="Outro projeto" />
+          <h3>Locker Comunitário (ODS 10)</h3>
+          <p>Conceito de armários inteligentes para inclusão logística.</p>
+          <div class="acoes-card">
+            <a class="btn btn_secundaria" href="#" target="_blank" rel="noopener">Saiba mais</a>
+          </div>
+        </article>
+        -->
+      </div>
     </section>
 
+    <!-- CONTATO -->
     <section id="contato" class="secao">
       <h2>Contato</h2>
-      <form id="form">
-        <input type="text" placeholder="Seu nome" required>
-        <input type="email" placeholder="Seu e-mail" required>
-        <textarea placeholder="Mensagem" required></textarea>
-        <button>Enviar</button>
+      <form id="formContato" class="form">
+        <label>
+          Nome
+          <input type="text" name="nome" placeholder="Seu nome" required />
+        </label>
+
+        <label>
+          E-mail
+          <input type="email" name="email" placeholder="seu@email" required />
+        </label>
+
+        <label>
+          Mensagem
+          <textarea name="mensagem" rows="4" placeholder="Sua mensagem" required></textarea>
+        </label>
+
+        <div class="acoes-contato">
+          <button type="submit" class="btn">Enviar</button>
+          <a class="btn btn_secundaria" href="tel:+5511975768548">Ligar: +55 (11) 97576-8548</a>
+          <a class="btn btn_secundaria" href="https://wa.me/5511975768548" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
       </form>
     </section>
   </main>
 
   <footer class="rodape">
-    <p>© <span id="ano"></span> Rafael Ribeiro</p>
+    <span>© <span id="ano"></span> Rafael Ribeiro</span>
   </footer>
 
   <script src="script.js"></script>
