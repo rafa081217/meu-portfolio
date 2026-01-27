@@ -1,105 +1,172 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Meu Portfólio • Rafael Ribeiro</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mural de Recados – Comunidade DER</title>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 40px auto;
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      text-align: center;
+      color: #1a1a1a;
+    }
+
+    p {
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .alerta {
+      background: #fff3cd;
+      border-left: 5px solid #ffcc00;
+      padding: 12px;
+      margin-bottom: 20px;
+      font-size: 14px;
+    }
+
+    label {
+      font-weight: bold;
+      margin-top: 15px;
+      display: block;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+      box-sizing: border-box; /* Garante que o padding não quebre a largura */
+    }
+
+    textarea {
+      min-height: 90px;
+    }
+
+    button {
+      margin-top: 20px;
+      width: 100%;
+      padding: 12px;
+      background: #007bff;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #0056b3;
+    }
+
+    /* Estilização do QRCode */
+    .qrcode-container {
+      margin-top: 30px;
+      text-align: center;
+      padding: 20px;
+      border-top: 1px dashed #ccc;
+    }
+
+    #qrcode {
+      display: inline-block;
+      padding: 10px;
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: #666;
+      margin-top: 20px;
+      padding-bottom: 20px;
+    }
+  </style>
 </head>
+
 <body>
-  <!-- Topo fixo com navegação -->
-  <header class="topo">
-    <nav class="container">
-      <a class="logo" href="#sobre">Rafael Ribeiro</a>
-      <ul class="menu">
-        <li><a href="#sobre">Sobre Mim</a></li>
-        <li><a href="#formacao">Formação</a></li>
-        <li><a href="#portfolio">Portfólio</a></li>
-        <li><a href="#contato">Contato</a></li>
-      </ul>
-    </nav>
-  </header>
+  <div class="container">
 
-  <main class="container">
-    <!-- SOBRE -->
-    <section id="sobre" class="secao">
-      <img src="imagens/perfil.jpg" class="foto-perfil" alt="Foto de Rafael Ribeiro" />
-      <h1>Olá! Sou Rafael Ribeiro Pinto</h1>
-      <p>
-        Carteiro motorizado nos Correios (SP) e estudante de Tecnologia em Banco de Dados (Uninter).
-        Tenho interesse em dados, BI e projetos sociais.
-      </p>
-    </section>
+    <h1>Mural de Recados de Entrega</h1>
 
-    <!-- FORMAÇÃO -->
-    <section id="formacao" class="secao">
-      <h2>Formação</h2>
-      <ul class="lista">
-        <li><strong>Tecnologia em Banco de Dados</strong> — Uninter (em andamento)</li>
-        <li>Estudos complementares: Power BI, SQL, Python, Governança em TI</li>
-      </ul>
-    </section>
+    <p>
+      Este espaço foi criado para ajudar moradores da <strong>Comunidade DER</strong>,
+      especialmente de becos e vielas, a orientar a entrega de encomendas.
+    </p>
 
-    <!-- PORTFÓLIO -->
-    <section id="portfolio" class="secao">
-      <h2>Portfólio</h2>
+    <div class="alerta">
+      <strong>Aviso importante:</strong><br>
+      Informe corretamente o <strong>número completo do rastreio</strong> e o
+      <strong>endereço da encomenda</strong>.<br>
+      Não informe CPF, RG ou dados bancários.<br>
+      Ao autorizar entrega em terceiros ou pontos alternativos,
+      o destinatário assume total responsabilidade pelo recebimento.
+    </div>
 
-      <div class="cards">
-        <article class="card">
-          <img src="imagens/projeto1.jpg" alt="Projeto de exemplo" />
-          <h3>Dashboard de Entregas (Power BI)</h3>
-          <p>Exemplo de atividade: análise de entregas, tempo e SLAs.</p>
-          <div class="acoes-card">
-            <a class="btn btn_secundaria" href="#" target="_blank" rel="noopener">Ver demo</a>
-          </div>
-        </article>
+    <form action="https://formspree.io/f/mqarvnod" method="POST">
 
-        <!-- Você pode duplicar este bloco <article> para novos itens -->
-        <!--
-        <article class="card">
-          <img src="imagens/projeto2.jpg" alt="Outro projeto" />
-          <h3>Locker Comunitário (ODS 10)</h3>
-          <p>Conceito de armários inteligentes para inclusão logística.</p>
-          <div class="acoes-card">
-            <a class="btn btn_secundaria" href="#" target="_blank" rel="noopener">Saiba mais</a>
-          </div>
-        </article>
-        -->
-      </div>
-    </section>
+      <label>Nome do destinatário</label>
+      <input type="text" name="nome_destinatario" placeholder="Nome que consta na encomenda" required>
 
-    <!-- CONTATO -->
-    <section id="contato" class="secao">
-      <h2>Contato</h2>
-      <form id="formContato" class="form">
-        <label>
-          Nome
-          <input type="text" name="nome" placeholder="Seu nome" required />
-        </label>
+      <label>Endereço completo da encomenda</label>
+      <input type="text" name="endereco" placeholder="Rua, número, complemento" required>
 
-        <label>
-          E-mail
-          <input type="email" name="email" placeholder="seu@email" required />
-        </label>
+      <label>Número completo do rastreio</label>
+      <input type="text" name="codigo_rastreio" placeholder="Ex: AB123456789BR" required>
 
-        <label>
-          Mensagem
-          <textarea name="mensagem" rows="4" placeholder="Sua mensagem" required></textarea>
-        </label>
+      <label>Telefone para contato (opcional)</label>
+      <input type="tel" name="telefone" placeholder="WhatsApp">
 
-        <div class="acoes-contato">
-          <button type="submit" class="btn">Enviar</button>
-          <a class="btn btn_secundaria" href="tel:+5511975768548">Ligar: +55 (11) 97576-8548</a>
-          <a class="btn btn_secundaria" href="https://wa.me/5511975768548" target="_blank" rel="noopener">WhatsApp</a>
-        </div>
-      </form>
-    </section>
-  </main>
+      <label>Recado / Autorização de entrega</label>
+      <textarea name="recado" placeholder="Ex: Autorizo deixar na barbearia do João, na rua principal." required></textarea>
 
-  <footer class="rodape">
-    <span>© <span id="ano"></span> Rafael Ribeiro</span>
-  </footer>
+      <button type="submit">Enviar Recado</button>
 
-  <script src="script.js"></script>
+    </form>
+
+    <div class="qrcode-container">
+      <p><strong>Acesse este mural pelo celular:</strong></p>
+      <div id="qrcode"></div>
+    </div>
+
+    <footer>
+      Projeto extensionista – ODS 10 (Redução das Desigualdades)<br>
+      Solução baseada nos princípios do Desenho Universal
+    </footer>
+
+  </div>
+
+  <script type="text/javascript">
+    new QRCode(document.getElementById("qrcode"), {
+      text: "https://rafa081217.github.io/mural-recados-comunidade-der/",
+      width: 128,
+      height: 128,
+      colorDark : "#000000",
+      colorLight : "#ffffff",
+      correctLevel : QRCode.CorrectLevel.H
+    });
+  </script>
+
 </body>
 </html>
